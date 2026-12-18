@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zumpo//Platform API Sunset Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Social & Ads API Sunsets (Zumpo)
+X-WR-CALDESC:2026-2028 deprecation and sunset deadlines for Social, Paid Ads, Messaging, and Commerce APIs. Interactive tracker: https://zumpo.io/tools/api-sunset-tracker
+BEGIN:VEVENT
+UID:tiktok-marketing-v1-3@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[API Sunset] TikTok Marketing API v1.3 (v1.3)
+DESCRIPTION:Legacy TikTok Marketing API v1.3 campaign and reporting endpoints sunset 2027-01-01 as TikTok consolidates advertisers onto upgraded Smart+ and newer Business API surfaces.\n\nBreaking impact: Direct campaign management and legacy reporting jobs return deprecation errors unless migrated ahead of cutoff.\n\nQuota/Pricing: App-level QPS throttling on /open_api/v1.3/ plus 1\,000 events per batch ceiling on TikTok Events API v1.3.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/tiktok-ads-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until TikTok Marketing API v1.3 sunset (2027-01-01)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tradedesk-platform-v3@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:[API Sunset] The Trade Desk Platform API v3 (v3 (OpenTTD))
+DESCRIPTION:OpenTTD Platform API v3 advertises x-legacyDate: 2027-01-11 on legacy advertiser and campaign REST endpoints.\n\nBreaking impact: Legacy v3 advertiser and campaign endpoints stop serving once x-legacyDate enforcement takes effect.\n\nQuota/Pricing: Partner advertiser queries cap at 250 records/page\; OpenTTD API tokens expire between 1 week and 1 year.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/the-trade-desk-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until The Trade Desk Platform API v3 sunset (2027-01-11)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:google-ads-v25@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:[API Sunset] Google Ads API v25 (v25)
+DESCRIPTION:Google Ads releases major API versions multiple times per year with ~12-month support windows\; v25 sunsets in August 2027 (developer token optionality took effect 2026-09-09).\n\nBreaking impact: Requests to sunset major versions fail with UNSUPPORTED_VERSION errors until every client SDK and GAQL query is upgraded.\n\nQuota/Pricing: Daily operations limits by developer access tier\, per-CID GAQL reporting throttles\, and 2\,000-event batch bounds on Data Manager.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/google-ads-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until Google Ads API v25 sunset (2027-08-01)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reddit-ads-v3@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[API Sunset] Reddit Ads API v3 (v3)
+DESCRIPTION:Reddit Ads API v3 enters its Last Stable Quarter in Q3 2027 and sunsets 2027-09-30\, after which requests return HTTP 410 Gone.\n\nBreaking impact: Unmigrated v3 callers receive hard HTTP 410 Gone responses starting Q4 2027.\n\nQuota/Pricing: App-level weighted rate-limit policies enforced per endpoint group without a fixed per-tenant daily quota ceiling.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/reddit-ads-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until Reddit Ads API v3 sunset (2027-09-30)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hubspot-crm-v3@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[API Sunset] HubSpot CRM API v3 (DBV Transition) (v3 / 2026-09 DBV)
+DESCRIPTION:Associations and OAuth revoke migrated to Date-Based Versioning (/2026-09/)\; remaining /crm/v3/ endpoints reach end-of-support in September 2027.\n\nBreaking impact: Legacy unversioned /crm/v3/ CRM calls lose support as HubSpot completes its Date-Based Versioning rollout.\n\nQuota/Pricing: 100 requests per 10 seconds per account OAuth burst ceiling alongside daily plan call limits.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/hubspot-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until HubSpot CRM API v3 (DBV Transition) sunset (2027-09-30)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-admin-2026-10@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:[API Sunset] Shopify Admin API 2026-10 (2026-10)
+DESCRIPTION:Quarterly YYYY-MM releases remain supported for 12 months\; 2026-10 sunsets 2027-10-16 15:00 UTC\, after which Shopify silently falls forward to the oldest supported version.\n\nBreaking impact: Silent fall-forward can break GraphQL field selections and webhook schemas overnight when a release ages out.\n\nQuota/Pricing: Per-shop GraphQL query cost leaky bucket and restore rate rather than a flat request-per-minute ceiling.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/shopify-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until Shopify Admin API 2026-10 sunset (2027-10-16)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-marketing-yyyymm@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:[API Sunset] LinkedIn Marketing & Community API (YYYYMM) (202611)
+DESCRIPTION:Monthly versioned Linkedin-Version: YYYYMM headers carry a 1-year support window per release (version 202611 sunsets 2027-11-16).\n\nBreaking impact: Pinning an old YYYYMM header triggers sudden HTTP 426 failures 12 months after publication.\n\nQuota/Pricing: Daily app-level and member-level quotas reset at midnight UTC\; sunset versions fail with HTTP 426 Upgrade Required.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/linkedin-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until LinkedIn Marketing & Community API (YYYYMM) sunset (2027-11-16)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-date-revisions@sunsets.zumpo.io
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:[API Sunset] Klaviyo API (Date Revisions) (2026-10-15)
+DESCRIPTION:Date-based revision: YYYY-MM-DD headers are retired 2 years after release\; revision 2026-10-15 sunsets 2028-10-15.\n\nBreaking impact: Retired revision headers are rejected once the 2-year deprecation window closes.\n\nQuota/Pricing: Up to 3\,500 requests/minute per account with burst/steady endpoint tiers and unique_id event deduplication.\n\nTracker: https://zumpo.io/tools/api-sunset-tracker
+URL:https://zumpo.io/klaviyo-api
+BEGIN:VALARM
+TRIGGER:-P30D
+ACTION:DISPLAY
+DESCRIPTION:30 days until Klaviyo API (Date Revisions) sunset (2028-10-15)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
